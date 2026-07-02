@@ -143,46 +143,67 @@ github:
 
 ---
 
+{% include feature_row %}
+<!-- {% include feature_row id="feature_row2" %} -->
+{% include feature_row id="feature_row3" %}
+
+<!-- {% include feature_row id="feature_row4" %} -->
+{% include feature_row id="feature_row5" %}
+
+<!-- {% include feature_row id="feature_row6" %} -->
+{% include feature_row id="feature_row7" %}
+
+{% include feature_row id="feature_row9" %}
+
+{% include feature_row id="feature_row11" %}
+
+{% include feature_row id="footnote" type="center" %}
+
 <div class="works-filter">
+  <label for="works-category-select" class="works-filter__label">Filter projects:</label>
   <select id="works-category-select" class="works-filter__select" aria-label="Works category">
-    <option value="Data Engineering" selected>Data Engineering</option>
+    <option value="" selected>All Categories</option>
+    <option value="Data Engineering">Data Engineering</option>
     <option value="Analytics Engineering">Analytics Engineering</option>
     <option value="Data Science">Data Science</option>
-    <option value="">All</option>
   </select>
 </div>
 
-{% include feature_row %}
-
 <style>
 .works-filter {
-  float: right;
-  max-width: 280px;
-  margin: 0 0 1.5em 1.5em;
-  text-align: right;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin: 1.5em 0 2em 0;
+}
+.works-filter__label {
+  font-weight: bold;
+  color: #333;
 }
 .works-filter__select {
-  width: 100%;
-  background: rgba(255,255,255,0.14);
-  color: #fff;
-  border: 1px solid rgba(255,255,255,0.25);
-  padding: 0.65em 0.8em;
+  min-width: 220px;
+  background-color: #fff;
+  color: #333;
+  border: 2px solid #ccc;
+  padding: 0.5em 0.75em;
   border-radius: 0.35em;
-  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08);
-}
-.works-filter__select option {
-  background: rgba(255,255,255,0.06);
-  color: #fff;
+  font-size: 0.95em;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
 }
 .works-filter__select:focus {
   outline: none;
-  box-shadow: 0 0 0 2px rgba(255,255,255,0.18);
+  border-color: #3d348b;
+  box-shadow: 0 0 0 3px rgba(61, 52, 139, 0.15);
 }
 @media (max-width: 768px) {
   .works-filter {
-    float: none;
-    text-align: left;
-    margin-left: 0;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+  .works-filter__select {
+    width: 100%;
   }
 }
 </style>
@@ -202,23 +223,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 
-<!-- {% include feature_row id="feature_row2" %}
- -->
-{% include feature_row id="feature_row3" %}
 
-<!-- {% include feature_row id="feature_row4" %}
- -->
-{% include feature_row id="feature_row5" %}
-
-<!-- {% include feature_row id="feature_row6" %}
- -->
-{% include feature_row id="feature_row7" %}
-
-{% include feature_row id="feature_row9" %}
-
-{% include feature_row id="feature_row11" %}
-
-{% include feature_row id="footnote" type="center" %}
 
 
 

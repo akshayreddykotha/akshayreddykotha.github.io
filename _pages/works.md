@@ -143,6 +143,16 @@ github:
 
 ---
 
+<div class="works-filter">
+  <label for="works-category-select" class="works-filter__label">Filter projects:</label>
+  <select id="works-category-select" class="works-filter__select" aria-label="Works category">
+    <option value="" selected>All Categories</option>
+    <option value="Data Engineering">Data Engineering</option>
+    <option value="Analytics Engineering">Analytics Engineering</option>
+    <option value="Data Science">Data Science</option>
+  </select>
+</div>
+
 {% include feature_row %}
 <!-- {% include feature_row id="feature_row2" %} -->
 {% include feature_row id="feature_row3" %}
@@ -158,16 +168,6 @@ github:
 {% include feature_row id="feature_row11" %}
 
 {% include feature_row id="footnote" type="center" %}
-
-<div class="works-filter">
-  <label for="works-category-select" class="works-filter__label">Filter projects:</label>
-  <select id="works-category-select" class="works-filter__select" aria-label="Works category">
-    <option value="" selected>All Categories</option>
-    <option value="Data Engineering">Data Engineering</option>
-    <option value="Analytics Engineering">Analytics Engineering</option>
-    <option value="Data Science">Data Science</option>
-  </select>
-</div>
 
 <style>
 .works-filter {

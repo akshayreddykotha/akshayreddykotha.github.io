@@ -43,7 +43,6 @@ feature_row3:
     url: "https://lookerstudio.google.com/s/j5eZ9Fl33WM"
     btn_class: "btn--primary"
     btn_label: "View analysis" 
-feature_row5:
   - category: "Analytics Engineering"
     image_path: /images/hows-life.png
     alt: "official-logo-oecd-better-life-initiative"
@@ -60,6 +59,7 @@ feature_row5:
     url: https://www.catchafire.org/profiles/1635490/
     btn_class: "btn--primary"
     btn_label: "List of projects"
+feature_row5:
   - category: "Data Science"
     image_path: /images/people-data.jpg
     alt: "python-package"
@@ -68,7 +68,6 @@ feature_row5:
     url: "https://github.com/akshayreddykotha/peopleanalyticsdata"
     btn_class: "btn--primary"
     btn_label: "Learn more" 
-feature_row7:
   - category: "Data Science"
     image_path: /images/media-mix-modelling.png
     alt: "project-title"
@@ -77,14 +76,6 @@ feature_row7:
     url: "https://mail.google.com/mail/u/0/?view=cm&fs=1&tf=1&source=mailto&to=akotha@ucsd.edu"
     btn_class: "btn--primary"
     btn_label: "Ask me" 
-  - category: "Analytics Engineering"
-    image_path: /images/tienda-google-merchandise-store.jpg
-    alt: "official-logo-google-merchandise-store"
-    title: "Google Merchandise Store - Discovery"
-    excerpt: "This is a prototype of C-level report to understand website performance of a company. Here, it's Google Merchandise Store."
-    url: "https://datastudio.google.com/u/0/reporting/b3b98754-840f-4a38-a87e-c6b13229f221/page/qmuIB"
-    btn_class: "btn--primary"
-    btn_label: "View and download Report"
   - category: "Data Science"
     image_path: /images/cookie-cats-banner.jpg
     alt: "mobile-game-analytics"
@@ -93,7 +84,7 @@ feature_row7:
     url: "https://github.com/akshayreddykotha/mobile-game-analytics"
     btn_class: "btn--primary"
     btn_label: "Learn more"
-feature_row9:
+feature_row7:
   - category: "Data Science"
     image_path: /images/rating-recommend.png
     alt: "rating-prediction"
@@ -110,23 +101,6 @@ feature_row9:
     url: "https://github.com/akshayreddykotha/regression-analysis-in-excel"
     btn_class: "btn--primary"
     btn_label: "Learn more"
-  - category: "Analytics Engineering"
-    image_path: /images/google-merchandise-store-ga4.jpg
-    alt: "official-logo-google-merchandise-store-edit"
-    title: "Google Merchandise Store - Discovery - GA4 Edition"
-    excerpt: "This is a high level performance reporting of Google Merchandise Store data with GA4 functionality."
-    url: "https://datastudio.google.com/reporting/f49657cf-fd5b-4214-bea4-ae4d31db5459"
-    btn_class: "btn--primary"
-    btn_label: "View report"
-feature_row11:
-  - category: "Analytics Engineering"
-    image_path: https://img.particlenews.com/image.php?type=thumbnail_1024x576&url=2xR9wr_0Nt3lCjk00
-    alt: "sql-querying"
-    title: "SQL Data Exploration on Jupyter"
-    excerpt: "A simple initiative to setup an environment locally and query. You also have some basic clauses covered in the blog."
-    url: "/sql-querying-jupyter/"
-    btn_class: "btn--primary"
-    btn_label: "Learn more"
   - category: "Data Science"
     image_path: /images/what-is-what-statistics-data-science.png
     alt: "tableau-dashboard"
@@ -135,6 +109,31 @@ feature_row11:
     url: "https://public.tableau.com/profile/akshaykotha#!/vizhome/TheWhat-is-WhatofStatisticsandDataScience/Dashboard"
     btn_class: "btn--primary"
     btn_label: "Bookmark It"
+feature_row9:
+  - category: "Analytics Engineering"
+    image_path: https://img.particlenews.com/image.php?type=thumbnail_1024x576&url=2xR9wr_0Nt3lCjk00
+    alt: "sql-querying"
+    title: "SQL Data Exploration on Jupyter"
+    excerpt: "A simple initiative to setup an environment locally and query. You also have some basic clauses covered in the blog."
+    url: "/sql-querying-jupyter/"
+    btn_class: "btn--primary"
+    btn_label: "Learn more"
+  - category: "Analytics Engineering"
+    image_path: /images/google-merchandise-store-ga4.jpg
+    alt: "official-logo-google-merchandise-store-edit"
+    title: "Google Merchandise Store - Discovery - GA4 Edition"
+    excerpt: "This is a high level performance reporting of Google Merchandise Store data with GA4 functionality."
+    url: "https://datastudio.google.com/reporting/f49657cf-fd5b-4214-bea4-ae4d31db5459"
+    btn_class: "btn--primary"
+    btn_label: "View report"  
+  - category: "Analytics Engineering"
+    image_path: /images/tienda-google-merchandise-store.jpg
+    alt: "official-logo-google-merchandise-store"
+    title: "Google Merchandise Store - Discovery"
+    excerpt: "This is a prototype of C-level report to understand website performance of a company. Here, it's Google Merchandise Store."
+    url: "https://datastudio.google.com/u/0/reporting/b3b98754-840f-4a38-a87e-c6b13229f221/page/qmuIB"
+    btn_class: "btn--primary"
+    btn_label: "View and download Report"
 footnote:
   - excerpt: 'All the works published and thoughts shared are my own.'
     
@@ -146,8 +145,8 @@ github:
 <div class="works-filter">
   <label for="works-category-select" class="works-filter__label">Filter projects:</label>
   <select id="works-category-select" class="works-filter__select" aria-label="Works category">
-    <option value="" selected>All Categories</option>
-    <option value="Data Engineering">Data Engineering</option>
+    <option value="All Categories">All Categories</option>
+    <option value="" selected>Data Engineering</option>
     <option value="Analytics Engineering">Analytics Engineering</option>
     <option value="Data Science">Data Science</option>
   </select>
@@ -164,8 +163,6 @@ github:
 {% include feature_row id="feature_row7" %}
 
 {% include feature_row id="feature_row9" %}
-
-{% include feature_row id="feature_row11" %}
 
 {% include feature_row id="footnote" type="center" %}
 

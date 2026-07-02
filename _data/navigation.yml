@@ -4,6 +4,8 @@ main:
     url: /about/
   - title: "Works"
     url: /works/
+  - title: "Works Test"
+    url: /works1/
   - title: "Knowledge"
     url: /knowledge/
   - title: "What else"

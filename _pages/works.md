@@ -111,7 +111,7 @@ feature_row7:
     btn_label: "Bookmark It"
 feature_row9:
   - category: "Analytics Engineering"
-    image_path: https://img.particlenews.com/image.php?type=thumbnail_1024x576&url=2xR9wr_0Nt3lCjk00
+    image_path: /images/sql-on-jupyter.jpg
     alt: "sql-querying"
     title: "SQL Data Exploration on Jupyter"
     excerpt: "A simple initiative to setup an environment locally and query. You also have some basic clauses covered in the blog."
@@ -146,7 +146,7 @@ github:
   <label for="works-category-select" class="works-filter__label">Filter projects:</label>
   <select id="works-category-select" class="works-filter__select" aria-label="Works category">
     <option value="All Categories">All Categories</option>
-    <option value="" selected>Data Engineering</option>
+    <option value="Data Engineering" selected>Data Engineering</option>
     <option value="Analytics Engineering">Analytics Engineering</option>
     <option value="Data Science">Data Science</option>
   </select>

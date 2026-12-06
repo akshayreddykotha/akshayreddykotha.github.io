@@ -147,6 +147,7 @@ include:
   - _pages
   - _knowledge
 exclude:
+  - _archive
   - "*.sublime-project"
   - "*.sublime-workspace"
   - vendor
